@@ -6,6 +6,10 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Removed
+- `keeper/` (the Keeper bot, @keepXsavebot) moved to its own repository `noname-programmer/telegram-agent`,
+  together with the history of the folder and its scenarios (`test/keeper.js`).
+
 ### Added
 - `keeper/`: a second, separate bot. It connects through Telegram Business and shows the user messages
   that the other person deleted or edited; Mini App with history, Pro subscription paid in Telegram Stars,
